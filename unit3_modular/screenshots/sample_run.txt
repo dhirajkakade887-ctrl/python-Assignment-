@@ -79,7 +79,7 @@ Choice: Search by (r)oll number or (n)ame? Roll number: Error: No student with r
 4. Delete student         9. Reload data from file
 5. List all students      0. Exit
 
-Choice: Search by (r)oll number or (n)ame? Name contains: 103: Chitra Nair
+Choice: Search by (r)oll number or (n)ame? Name contains: 103: dhiraj kakade
 
 ===== Student Record Management System v3 =====
 1. Add student            6. Class summary / ranking
@@ -109,10 +109,10 @@ Choice:   1. 101   Asha Rao             86.60  A
 5. List all students      0. Exit
 
 Choice: Students: 3  Class average: 81.07
-Topper: Chitra Nair (93.0)   Lowest: Bo Lin (63.6)
-  1. Chitra Nair
-  2. Asha Rao
-  3. Bo Lin
+Topper: yash gadikar (93.0)   Lowest: Bo Lin (63.6)
+  1. yash gadikar
+  2. soham more
+  3. dhiraj kakade
 
 ===== Student Record Management System v3 =====
 1. Add student            6. Class summary / ranking
@@ -125,8 +125,8 @@ Choice: Roll number: ============================================
             STUDENT REPORT CARD
 ============================================
 Roll No    : 103
-Name       : Chitra Nair
-Department : CSE
+Name       : yash gadikar
+Department : AIDS
 --------------------------------------------
 No. Subject                  Marks
 --------------------------------------------
